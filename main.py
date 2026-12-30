@@ -55,6 +55,8 @@ def write_session(res, s):
 
 async def get_token(http, **data):
     r = await http.post(TOKEN_URL, data={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET, **data})
+    if r.status_code == 401 and "invalid_client" in r.text:
+        raise HTTPException(500, "The Hevy login is not set up yet.")
     if r.status_code in (400, 401, 403):
         raise HTTPException(401, "The Hevy connection ended. Connect again.")
     r.raise_for_status()
@@ -140,7 +142,9 @@ async def callback(req: Request, code="", state="", error=""):
     async with client() as http:
         try:
             s, t = await get_token(http, grant_type="authorization_code", code=code)
-        except (HTTPException, httpx.HTTPError):
+        except HTTPException as e:
+            return RedirectResponse("/?error=setup" if e.status_code == 500 else "/?error=login")
+        except httpx.HTTPError:
             return RedirectResponse("/?error=login")
     res = RedirectResponse("/?connected=1")
     write_session(res, s | {"name": t.get("username", "")})
