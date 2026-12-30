@@ -26,8 +26,8 @@ CLIENT_ID = os.getenv("HEVY_CLIENT_ID", "")
 CLIENT_SECRET = os.getenv("HEVY_CLIENT_SECRET", "")
 YT_KEY = os.getenv("YOUTUBE_API_KEY", "")
 YT = "https://www.googleapis.com/youtube/v3"
-# Without a fixed key, everyone is logged out on each restart.
-KEY = os.getenv("SECRET_KEY") or secrets.token_hex(32)
+# Encrypts the login cookies. It has to stay the same across restarts, or everyone is logged out.
+KEY = os.getenv("SECRET_KEY") or CLIENT_SECRET or secrets.token_hex(32)
 
 box = Fernet(base64.urlsafe_b64encode(hashlib.sha256(KEY.encode()).digest()))
 cookie = dict(httponly=True, secure=BASE_URL.startswith("https"), samesite="lax")

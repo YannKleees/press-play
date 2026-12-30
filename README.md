@@ -48,7 +48,7 @@ Then fill in `.env`:
 | Variable | Value |
 |---|---|
 | `HEVY_CLIENT_ID`, `HEVY_CLIENT_SECRET` | From your Hevy OAuth app |
-| `SECRET_KEY` | Output of `python -c "import secrets; print(secrets.token_hex(32))"` |
+| `SECRET_KEY` | Optional. Encrypts the login cookies, the client secret is used without it |
 | `BASE_URL` | `http://localhost:3000`, or your public https address |
 | `YOUTUBE_API_KEY` | Optional, for video search |
 
