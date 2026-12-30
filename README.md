@@ -3,12 +3,11 @@
 Tap what you want to train and what is free around you, then start. Every set lands in [Hevy](https://hevy.com).
 
 <p>
-  <img src="docs/1-muscles.png" width="30%" alt="A 3D body with chest, shoulders and triceps lit in blue">
-  <img src="docs/2-equipment.png" width="30%" alt="A 3D room full of gym equipment">
-  <img src="docs/3-workout.png" width="30%" alt="A finished workout with a video for every exercise">
+  <a href="docs/promo.mp4"><img src="docs/demo.webp" width="24%" alt="Tapping muscles and equipment in the app"></a>
+  <img src="docs/1-muscles.png" width="24%" alt="A 3D body with chest, shoulders and triceps lit in blue">
+  <img src="docs/2-equipment.png" width="24%" alt="A 3D room full of gym equipment">
+  <img src="docs/3-workout.png" width="24%" alt="A finished workout with a video for every exercise">
 </p>
-
-<a href="docs/promo.mp4"><img src="docs/demo.webp" width="30%" alt="Tapping muscles and equipment in the app"></a>
 
 **[Watch the 48 second video with sound](docs/promo.mp4)**
 
