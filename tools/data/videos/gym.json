@@ -1,0 +1,1253 @@
+[
+ {
+  "video": "67IKq2obfFU",
+  "title": "Beginner Full Body Workout Routine (EP16 - Gym Beginner Series)",
+  "by": "KevTheTrainer",
+  "len": 298,
+  "kind": "guide",
+  "split": [
+   "Full body"
+  ],
+  "gear": [
+   "legpress",
+   "legcurl",
+   "cable"
+  ],
+  "other": [
+   "chest press machine"
+  ],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 30,
+    "name": "Warm up"
+   },
+   {
+    "t": 44,
+    "name": "Chest press",
+    "hevy": "Chest Press (Machine)"
+   },
+   {
+    "t": 105,
+    "name": "Leg press",
+    "hevy": "Leg Press (Machine)"
+   },
+   {
+    "t": 146,
+    "name": "Lat pulldown",
+    "hevy": "Lat Pulldown (Machine)"
+   },
+   {
+    "t": 189,
+    "name": "Bicep curl",
+    "hevy": null
+   },
+   {
+    "t": 225,
+    "name": "Leg extension",
+    "hevy": "Leg Extension (Machine)"
+   },
+   {
+    "t": 272,
+    "name": "Ab burnout and cool-down",
+    "hevy": null
+   },
+   {
+    "t": 291,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "ddu9IO3rZ3I",
+  "title": "Beginner Upper Body Workout Routine (EP17 - GYM BEGINNER SERIES)",
+  "by": "KevTheTrainer",
+  "len": 286,
+  "kind": "guide",
+  "split": [
+   "Upper"
+  ],
+  "gear": [
+   "cable"
+  ],
+  "other": [
+   "chest press machine",
+   "shoulder press machine"
+  ],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 32,
+    "name": "Warm up"
+   },
+   {
+    "t": 46,
+    "name": "Chest press",
+    "hevy": "Chest Press (Machine)"
+   },
+   {
+    "t": 108,
+    "name": "Lat pulldown",
+    "hevy": "Lat Pulldown (Machine)"
+   },
+   {
+    "t": 152,
+    "name": "Shoulder press",
+    "hevy": "Seated Shoulder Press (Machine)"
+   },
+   {
+    "t": 185,
+    "name": "Bicep curl",
+    "hevy": null
+   },
+   {
+    "t": 221,
+    "name": "Triceps extension",
+    "hevy": null
+   },
+   {
+    "t": 261,
+    "name": "Ab burnout and cool-down",
+    "hevy": null
+   },
+   {
+    "t": 279,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "UrCYOVQb4eY",
+  "title": "Beginner Lower Body Workout Routine (EP18 - GYM BEGINNER SERIES)",
+  "by": "KevTheTrainer",
+  "len": 295,
+  "kind": "guide",
+  "split": [
+   "Legs"
+  ],
+  "gear": [
+   "legpress",
+   "legcurl"
+  ],
+  "other": [
+   "calf raise machine"
+  ],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 33,
+    "name": "Warm up"
+   },
+   {
+    "t": 48,
+    "name": "Leg press",
+    "hevy": "Leg Press (Machine)"
+   },
+   {
+    "t": 97,
+    "name": "Leg curl",
+    "hevy": "Seated Leg Curl (Machine)"
+   },
+   {
+    "t": 144,
+    "name": "Leg extension",
+    "hevy": "Leg Extension (Machine)"
+   },
+   {
+    "t": 192,
+    "name": "Calf raise",
+    "hevy": null
+   },
+   {
+    "t": 232,
+    "name": "Bodyweight squat",
+    "hevy": "Squat (Bodyweight)"
+   },
+   {
+    "t": 270,
+    "name": "Ab burnout and cool-down",
+    "hevy": null
+   },
+   {
+    "t": 288,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "IgbGmKkA7b4",
+  "title": "Beginner’s Full Body Gym Workout (Machines Only) | Build Muscle & Strength",
+  "by": "Tim Bullici",
+  "len": 482,
+  "kind": "guide",
+  "split": [
+   "Full body"
+  ],
+  "gear": [
+   "legpress",
+   "legcurl",
+   "cable"
+  ],
+  "other": [
+   "chest press machine",
+   "shoulder press machine",
+   "seated row machine"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 48,
+    "name": "Leg press machine",
+    "hevy": "Leg Press (Machine)"
+   },
+   {
+    "t": 105,
+    "name": "Chest press machine",
+    "hevy": "Chest Press (Machine)"
+   },
+   {
+    "t": 162,
+    "name": "Lat pulldown machine",
+    "hevy": "Lat Pulldown (Machine)"
+   },
+   {
+    "t": 199,
+    "name": "Hamstring curl machine",
+    "hevy": "Seated Leg Curl (Machine)"
+   },
+   {
+    "t": 253,
+    "name": "Shoulder press machine",
+    "hevy": "Seated Shoulder Press (Machine)"
+   },
+   {
+    "t": 291,
+    "name": "Seated row machine",
+    "hevy": "Seated Row (Machine)"
+   },
+   {
+    "t": 335,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "6yO6VQAAcIs",
+  "title": "GET FIT FAST with This Full Body Cable Machine Workout! | All Technique and Instructions",
+  "by": "The Jess Nichole",
+  "len": 1082,
+  "kind": "guide",
+  "split": [
+   "Full body"
+  ],
+  "gear": [
+   "cable"
+  ],
+  "other": [],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 106,
+    "name": "Pec fly",
+    "hevy": "Cable Fly Crossovers"
+   },
+   {
+    "t": 180,
+    "name": "Chest press",
+    "hevy": "Bench Press (Cable)"
+   },
+   {
+    "t": 230,
+    "name": "Shoulder press",
+    "hevy": null
+   },
+   {
+    "t": 289,
+    "name": "Triceps pulldown",
+    "hevy": "Triceps Pushdown"
+   },
+   {
+    "t": 382,
+    "name": "Mid row",
+    "hevy": null
+   },
+   {
+    "t": 470,
+    "name": "Straight arm pulldown",
+    "hevy": "Straight Arm Lat Pulldown (Cable)"
+   },
+   {
+    "t": 547,
+    "name": "Lat pulldown",
+    "hevy": "Lat Pulldown (Cable)"
+   },
+   {
+    "t": 619,
+    "name": "Torso twist",
+    "hevy": null
+   },
+   {
+    "t": 704,
+    "name": "Bicep curl",
+    "hevy": "Bicep Curl (Cable)"
+   },
+   {
+    "t": 773,
+    "name": "Cable pull through",
+    "hevy": "Cable Pull Through"
+   },
+   {
+    "t": 841,
+    "name": "Kickback",
+    "hevy": "Standing Cable Glute Kickbacks"
+   },
+   {
+    "t": 978,
+    "name": "Abduction kick",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "8XlOfyx2lDQ",
+  "title": "Brutal Leg Day for Growth | Full Leg Routine Explained",
+  "by": "Corey Perkins",
+  "len": 734,
+  "kind": "guide",
+  "split": [
+   "Legs"
+  ],
+  "gear": [
+   "barbell",
+   "legpress",
+   "legcurl",
+   "bike"
+  ],
+  "other": [
+   "V squat machine",
+   "standing leg curl machine",
+   "abductor machine",
+   "calf raise machine"
+  ],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 102,
+    "name": "Warm up"
+   },
+   {
+    "t": 198,
+    "name": "Back squat",
+    "hevy": "Squat (Barbell)"
+   },
+   {
+    "t": 295,
+    "name": "Romanian deadlift",
+    "hevy": "Romanian Deadlift (Barbell)"
+   },
+   {
+    "t": 358,
+    "name": "Reverse V squat",
+    "hevy": null
+   },
+   {
+    "t": 397,
+    "name": "Leg press",
+    "hevy": "Leg Press (Machine)"
+   },
+   {
+    "t": 443,
+    "name": "Standing leg curl",
+    "hevy": "Standing Leg Curls"
+   },
+   {
+    "t": 488,
+    "name": "Leg extension",
+    "hevy": "Leg Extension (Machine)"
+   },
+   {
+    "t": 537,
+    "name": "Abductor",
+    "hevy": "Hip Abduction (Machine)"
+   },
+   {
+    "t": 562,
+    "name": "Calf raise",
+    "hevy": null
+   },
+   {
+    "t": 602,
+    "name": "Cardio",
+    "hevy": null
+   },
+   {
+    "t": 666,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "FWDXsqHo14A",
+  "title": "The Best Science-Based PUSH Workout For Growth (Chest/Shoulders/Triceps)",
+  "by": "Jeremy Ethier",
+  "len": 720,
+  "kind": "guide",
+  "split": [
+   "Push"
+  ],
+  "gear": [
+   "barbell",
+   "bench",
+   "dumbbells",
+   "cable"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 99,
+    "name": "Incline barbell bench press",
+    "hevy": "Incline Bench Press (Barbell)"
+   },
+   {
+    "t": 267,
+    "name": "Standing dumbbell shoulder press",
+    "hevy": "Overhead Press (Dumbbell)"
+   },
+   {
+    "t": 344,
+    "name": "Paused flat dumbbell press",
+    "hevy": "Bench Press (Dumbbell)"
+   },
+   {
+    "t": 442,
+    "name": "Lean-away lateral raise",
+    "hevy": "Lateral Raise (Dumbbell)"
+   },
+   {
+    "t": 506,
+    "name": "Seated decline cable fly",
+    "hevy": "Seated Chest Flys (Cable)"
+   },
+   {
+    "t": 564,
+    "name": "Incline dumbbell overhead extension",
+    "hevy": "Triceps Extension (Dumbbell)"
+   }
+  ]
+ },
+ {
+  "video": "9B-5irFdB3c",
+  "title": "The Most Effective Science-Based PULL Workout (Back, Biceps, Rear Delts)  | Science Applied Ep 5",
+  "by": "Jeff Nippard",
+  "len": 744,
+  "kind": "guide",
+  "split": [
+   "Pull"
+  ],
+  "gear": [
+   "cable",
+   "barbell",
+   "dumbbells",
+   "band",
+   "pecdeck"
+  ],
+  "other": [
+   "T-bar row",
+   "row machine"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 50,
+    "name": "Eccentric lat pulldown",
+    "hevy": "Lat Pulldown (Cable)"
+   },
+   {
+    "t": 173,
+    "name": "T-bar row with bands",
+    "hevy": "T Bar Row"
+   },
+   {
+    "t": 284,
+    "name": "Unilateral machine row",
+    "hevy": "Iso-Lateral Row (Machine)"
+   },
+   {
+    "t": 326,
+    "name": "Cable pullover",
+    "hevy": "Straight Arm Lat Pulldown (Cable)"
+   },
+   {
+    "t": 385,
+    "name": "Snatch-grip shrug",
+    "hevy": "Shrug (Barbell)"
+   },
+   {
+    "t": 422,
+    "name": "Reverse pec deck superset",
+    "hevy": null
+   },
+   {
+    "t": 491,
+    "name": "EZ bar curl",
+    "hevy": "EZ Bar Biceps Curl"
+   },
+   {
+    "t": 531,
+    "name": "Dumbbell curl tri-set",
+    "hevy": "Bicep Curl (Dumbbell)"
+   },
+   {
+    "t": 642,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "tPphF8gepd8",
+  "title": "The Best Science-Based PULL Workout For Growth (Back/Biceps/Rear Delts)",
+  "by": "Jeremy Ethier",
+  "len": 600,
+  "kind": "guide",
+  "split": [
+   "Pull"
+  ],
+  "gear": [
+   "bar",
+   "barbell",
+   "cable",
+   "bench"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 84,
+    "name": "Pull-up",
+    "hevy": "Pull Up",
+    "sets": 3,
+    "reps": "6-10"
+   },
+   {
+    "t": 186,
+    "name": "Barbell row",
+    "hevy": "Bent Over Row (Barbell)",
+    "sets": 3,
+    "reps": "10-15"
+   },
+   {
+    "t": 254,
+    "name": "Reverse grip lat pulldown",
+    "hevy": "Reverse Grip Lat Pulldown (Cable)",
+    "sets": 3,
+    "reps": "8-12"
+   },
+   {
+    "t": 332,
+    "name": "Chest supported rear delt row",
+    "hevy": null,
+    "sets": 3,
+    "reps": "10-15"
+   },
+   {
+    "t": 414,
+    "name": "Narrow grip barbell curl",
+    "hevy": "Bicep Curl (Barbell)",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 456,
+    "name": "Face pull",
+    "hevy": "Face Pull",
+    "sets": 2,
+    "reps": "10-15"
+   }
+  ]
+ },
+ {
+  "video": "yoarBuH8Xrs",
+  "title": "Chest and Tricep Workout at Gym for Beginners with Machine | Planet Fitness Best Machine for Chest",
+  "by": "KT_Konarit",
+  "len": 618,
+  "kind": "guide",
+  "split": [
+   "Push"
+  ],
+  "gear": [
+   "pecdeck",
+   "cable"
+  ],
+  "other": [
+   "chest press machine",
+   "incline chest press machine",
+   "triceps press machine"
+  ],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 58,
+    "name": "Pec deck",
+    "hevy": "Butterfly (Pec Deck)"
+   },
+   {
+    "t": 134,
+    "name": "Machine chest press",
+    "hevy": "Chest Press (Machine)"
+   },
+   {
+    "t": 222,
+    "name": "Machine incline chest press",
+    "hevy": "Incline Chest Press (Machine)"
+   },
+   {
+    "t": 358,
+    "name": "Mid/lower machine chest press",
+    "hevy": "Chest Press (Machine)"
+   },
+   {
+    "t": 426,
+    "name": "Machine triceps pushdown",
+    "hevy": null
+   },
+   {
+    "t": 530,
+    "name": "One arm cable triceps",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "Swu1pxRJ4m4",
+  "title": "The ONLY 5 Barbell Exercises You Need for Muscle Mass 👌",
+  "by": "Criticalbench",
+  "len": 649,
+  "kind": "guide",
+  "split": [
+   "Full body"
+  ],
+  "gear": [
+   "barbell",
+   "bench"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 88,
+    "name": "Barbell squat",
+    "hevy": "Squat (Barbell)"
+   },
+   {
+    "t": 231,
+    "name": "Barbell deadlift",
+    "hevy": "Deadlift (Barbell)"
+   },
+   {
+    "t": 328,
+    "name": "Barbell row",
+    "hevy": "Bent Over Row (Barbell)"
+   },
+   {
+    "t": 382,
+    "name": "Barbell shoulder press",
+    "hevy": "Overhead Press (Barbell)"
+   },
+   {
+    "t": 462,
+    "name": "Barbell bench press",
+    "hevy": "Bench Press (Barbell)"
+   },
+   {
+    "t": 591,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "3IQVNjWH60A",
+  "title": "The Best Full UPPER BODY Workout For Max Muscle Growth (Science Applied)",
+  "by": "Jeff Nippard",
+  "len": 626,
+  "kind": "guide",
+  "split": [
+   "Upper"
+  ],
+  "gear": [
+   "barbell",
+   "bench",
+   "bar",
+   "cable",
+   "dumbbells"
+  ],
+  "other": [
+   "neck harness"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 62,
+    "name": "Barbell overhead press",
+    "hevy": "Overhead Press (Barbell)"
+   },
+   {
+    "t": 125,
+    "name": "Wide grip pull-up",
+    "hevy": "Wide Pull Up"
+   },
+   {
+    "t": 219,
+    "name": "Close grip bench press",
+    "hevy": "Bench Press - Close Grip (Barbell)"
+   },
+   {
+    "t": 265,
+    "name": "Row and lateral raise",
+    "hevy": null
+   },
+   {
+    "t": 406,
+    "name": "Cable fly and face pull",
+    "hevy": null
+   },
+   {
+    "t": 457,
+    "name": "Dumbbell curl",
+    "hevy": "Bicep Curl (Dumbbell)"
+   },
+   {
+    "t": 503,
+    "name": "Neck training",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "MDcnGfznHV8",
+  "title": "The Best Beginner's Upper Body Workout",
+  "by": "TylerPath",
+  "len": 926,
+  "kind": "guide",
+  "split": [
+   "Upper"
+  ],
+  "gear": [
+   "cable",
+   "dumbbells",
+   "bench"
+  ],
+  "other": [
+   "lateral raise machine",
+   "T-bar row"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 192,
+    "name": "Lat pulldown",
+    "hevy": "Lat Pulldown (Cable)"
+   },
+   {
+    "t": 329,
+    "name": "Dumbbell bench press",
+    "hevy": "Bench Press (Dumbbell)"
+   },
+   {
+    "t": 468,
+    "name": "Machine side raise",
+    "hevy": "Lateral Raise (Machine)"
+   },
+   {
+    "t": 553,
+    "name": "T-bar row",
+    "hevy": "T Bar Row"
+   },
+   {
+    "t": 684,
+    "name": "Superset for arms",
+    "hevy": null
+   },
+   {
+    "t": 846,
+    "name": "Ab training",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "Xg9B6pqHUQE",
+  "title": "The Best Science-Based Leg Day For Growth (Quads/Glutes/Hamstrings) | PUSH PULL LEGS SERIES",
+  "by": "Jeremy Ethier",
+  "len": 664,
+  "kind": "guide",
+  "split": [
+   "Legs"
+  ],
+  "gear": [
+   "barbell",
+   "bench",
+   "dumbbells"
+  ],
+  "other": [
+   "glute ham raise bench"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 24,
+    "name": "Barbell squat",
+    "hevy": "Squat (Barbell)",
+    "sets": 3,
+    "reps": "6-10"
+   },
+   {
+    "t": 145,
+    "name": "Barbell hip thrust",
+    "hevy": "Hip Thrust (Barbell)",
+    "sets": 3,
+    "reps": "12-15"
+   },
+   {
+    "t": 290,
+    "name": "Split squat",
+    "hevy": "Bulgarian Split Squat (Dumbbell)",
+    "sets": 4,
+    "reps": "8-12"
+   },
+   {
+    "t": 434,
+    "name": "Glute ham raise",
+    "hevy": null,
+    "sets": 3,
+    "reps": "10-15"
+   },
+   {
+    "t": 536,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "_kLBi8tF6Kk",
+  "title": "The Most Effective Science-Based Leg Day 2019 (New Upper/Lower Split)",
+  "by": "Jeff Nippard",
+  "len": 637,
+  "kind": "guide",
+  "split": [
+   "Legs"
+  ],
+  "gear": [
+   "barbell",
+   "legcurl",
+   "dumbbells"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 79,
+    "name": "Warm up"
+   },
+   {
+    "t": 103,
+    "name": "Back squat",
+    "hevy": "Squat (Barbell)"
+   },
+   {
+    "t": 259,
+    "name": "Romanian deadlift",
+    "hevy": "Romanian Deadlift (Barbell)"
+   },
+   {
+    "t": 309,
+    "name": "Walking lunge drop set",
+    "hevy": null
+   },
+   {
+    "t": 386,
+    "name": "Leg extension",
+    "hevy": "Leg Extension (Machine)"
+   },
+   {
+    "t": 441,
+    "name": "Hamstring curl",
+    "hevy": "Seated Leg Curl (Machine)"
+   },
+   {
+    "t": 472,
+    "name": "Abs and calves",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "XRsQR_0ByCs",
+  "title": "EZ Bar Arm Workout 💪 Biceps, Triceps & Forearms (7 Exercises)",
+  "by": "Criticalbench",
+  "len": 530,
+  "kind": "guide",
+  "split": [
+   "Upper"
+  ],
+  "gear": [
+   "barbell",
+   "bench"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 155,
+    "name": "Wide grip EZ bar curl",
+    "hevy": "EZ Bar Biceps Curl",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 204,
+    "name": "Reverse grip EZ bar curl",
+    "hevy": "Reverse Curl (Barbell)",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 254,
+    "name": "Close grip EZ bar curl",
+    "hevy": "EZ Bar Biceps Curl",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 303,
+    "name": "Seated overhead triceps extension",
+    "hevy": "Triceps Extension (Barbell)",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 343,
+    "name": "Skull crusher",
+    "hevy": "Skullcrusher (Barbell)",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 388,
+    "name": "Close grip press",
+    "hevy": "Bench Press - Close Grip (Barbell)",
+    "sets": 2,
+    "reps": "8-12"
+   },
+   {
+    "t": 433,
+    "name": "Barbell turns",
+    "hevy": null
+   }
+  ]
+ },
+ {
+  "video": "sCQI1EUE7bo",
+  "title": "The Most Effective Science-Based PUSH Workout | Part 2 (Science Applied Ep. 4)",
+  "by": "Jeff Nippard",
+  "len": 617,
+  "kind": "guide",
+  "split": [
+   "Push"
+  ],
+  "gear": [
+   "barbell",
+   "bench",
+   "dumbbells"
+  ],
+  "other": [
+   "medicine ball"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 35,
+    "name": "Overhead press",
+    "hevy": null
+   },
+   {
+    "t": 95,
+    "name": "Close grip bench press",
+    "hevy": "Bench Press - Close Grip (Barbell)"
+   },
+   {
+    "t": 147,
+    "name": "Incline dumbbell fly",
+    "hevy": "Incline Chest Fly (Dumbbell)"
+   },
+   {
+    "t": 257,
+    "name": "Shoulder superset",
+    "hevy": null
+   },
+   {
+    "t": 394,
+    "name": "Triceps isolation",
+    "hevy": null
+   },
+   {
+    "t": 448,
+    "name": "Medicine ball push-up",
+    "hevy": null
+   },
+   {
+    "t": 491,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "lniS9_gZ-fs",
+  "title": "MODEL BODY SERIES - PULL DAY WORKOUT - BACK & BICEPS",
+  "by": "Fit Media Channel",
+  "len": 416,
+  "kind": "guide",
+  "split": [
+   "Pull"
+  ],
+  "gear": [
+   "bar",
+   "cable",
+   "dumbbells"
+  ],
+  "other": [
+   "T-bar row"
+  ],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 20,
+    "name": "Pull-up",
+    "hevy": "Pull Up"
+   },
+   {
+    "t": 66,
+    "name": "Lat pulldown",
+    "hevy": "Lat Pulldown (Cable)"
+   },
+   {
+    "t": 111,
+    "name": "Single arm cable pulldown",
+    "hevy": "Single Arm Lat Pulldown"
+   },
+   {
+    "t": 153,
+    "name": "Superset pulldowns",
+    "hevy": null
+   },
+   {
+    "t": 206,
+    "name": "T-bar row",
+    "hevy": "T Bar Row"
+   },
+   {
+    "t": 233,
+    "name": "Single arm dumbbell row",
+    "hevy": "Bent Over Row (Dumbbell)"
+   },
+   {
+    "t": 261,
+    "name": "Cable pull and hold stretch",
+    "hevy": null
+   },
+   {
+    "t": 322,
+    "name": "Bicep curl",
+    "hevy": null
+   },
+   {
+    "t": 383,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "tGuniO-geyA",
+  "title": "Ultimate Smith Machine Glute Workout | Lower Body Workout for Stronger Glutes",
+  "by": "The Jess Nichole",
+  "len": 892,
+  "kind": "guide",
+  "split": [
+   "Legs"
+  ],
+  "gear": [
+   "smith"
+  ],
+  "other": [],
+  "source": "description",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 59,
+    "name": "Back squat",
+    "hevy": "Squat (Smith Machine)"
+   },
+   {
+    "t": 198,
+    "name": "Front squat",
+    "hevy": null
+   },
+   {
+    "t": 276,
+    "name": "Sumo squat",
+    "hevy": null
+   },
+   {
+    "t": 381,
+    "name": "Good morning",
+    "hevy": null
+   },
+   {
+    "t": 488,
+    "name": "Lunge",
+    "hevy": null
+   },
+   {
+    "t": 586,
+    "name": "Sumo deadlift",
+    "hevy": "Deadlift (Smith Machine)"
+   },
+   {
+    "t": 693,
+    "name": "Romanian deadlift",
+    "hevy": "Romanian Deadlift (Smith Machine)"
+   },
+   {
+    "t": 764,
+    "name": "Single leg Romanian deadlift",
+    "hevy": null
+   },
+   {
+    "t": 880,
+    "name": "Outro"
+   }
+  ]
+ },
+ {
+  "video": "ck1ge8luvHo",
+  "title": "Ultimate Cable Machine Push Day | Push Day 1: Chest, Shoulders, and Triceps Domination!",
+  "by": "Jason Mazurek Fitness",
+  "len": 644,
+  "kind": "guide",
+  "split": [
+   "Push"
+  ],
+  "gear": [
+   "cable",
+   "bench"
+  ],
+  "other": [],
+  "source": "chapters",
+  "items": [
+   {
+    "t": 0,
+    "name": "Intro"
+   },
+   {
+    "t": 81,
+    "name": "Incline bench press",
+    "hevy": null
+   },
+   {
+    "t": 252,
+    "name": "Shoulder press",
+    "hevy": null
+   },
+   {
+    "t": 332,
+    "name": "Cable fly",
+    "hevy": "Cable Fly Crossovers"
+   },
+   {
+    "t": 393,
+    "name": "Lateral raise",
+    "hevy": "Lateral Raise (Cable)"
+   },
+   {
+    "t": 512,
+    "name": "Triceps exercises",
+    "hevy": null
+   }
+  ]
+ }
+]

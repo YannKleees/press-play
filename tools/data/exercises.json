@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "79D0BB3A",
+  "title": "Bench Press (Barbell)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "triceps",
+   "shoulders"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell",
+   "bench"
+  ],
+  "pattern": "press",
+  "rank": 1
+ },
+ {
+  "id": "3601968B",
+  "title": "Bench Press (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "triceps",
+   "shoulders"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells",
+   "bench"
+  ],
+  "pattern": "press",
+  "rank": 1
+ },
+ {
+  "id": "07B38369",
+  "title": "Incline Bench Press (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "triceps",
+   "shoulders"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells",
+   "bench"
+  ],
+  "pattern": "incline",
+  "rank": 2
+ },
+ {
+  "id": "756EE329",
+  "title": "Floor Press (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "press",
+  "rank": 1
+ },
+ {
+  "id": "12017185",
+  "title": "Chest Fly (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "fly",
+  "rank": 3
+ },
+ {
+  "id": "651F844C",
+  "title": "Cable Fly Crossovers",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "fly",
+  "rank": 3
+ },
+ {
+  "id": "6FCD7755",
+  "title": "Chest Dip",
+  "type": "reps_only",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "bar",
+   "cable"
+  ],
+  "pattern": "dip",
+  "rank": 2
+ },
+ {
+  "id": "EAC7D9C5",
+  "title": "Chest Press (Band)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "press",
+  "rank": 2
+ },
+ {
+  "id": "392887AA",
+  "title": "Push Up",
+  "type": "reps_only",
+  "muscle": "chest",
+  "other": [
+   "triceps",
+   "shoulders"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "press",
+  "rank": 2
+ },
+ {
+  "id": "39C99849",
+  "title": "Incline Push Ups",
+  "type": "reps_only",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "press",
+  "rank": 3
+ },
+ {
+  "id": "6A6C31A5",
+  "title": "Lat Pulldown (Cable)",
+  "type": "weight_reps",
+  "muscle": "lats",
+  "other": [
+   "upper_back",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "pulldown",
+  "rank": 1
+ },
+ {
+  "id": "1B2B1E7C",
+  "title": "Pull Up",
+  "type": "reps_only",
+  "muscle": "lats",
+  "other": [
+   "upper_back",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "bar"
+  ],
+  "pattern": "pulldown",
+  "rank": 1
+ },
+ {
+  "id": "29083183",
+  "title": "Chin Up",
+  "type": "reps_only",
+  "muscle": "lats",
+  "other": [
+   "upper_back",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "bar"
+  ],
+  "pattern": "pulldown",
+  "rank": 2
+ },
+ {
+  "id": "D2FE7B2E",
+  "title": "Lat Pulldown (Band)",
+  "type": "weight_reps",
+  "muscle": "lats",
+  "other": [
+   "upper_back",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "pulldown",
+  "rank": 2
+ },
+ {
+  "id": "67280085",
+  "title": "Pullover (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "lats",
+  "other": [
+   "chest",
+   "upper_back",
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "pullover",
+  "rank": 3
+ },
+ {
+  "id": "D2387AB1",
+  "title": "Straight Arm Lat Pulldown (Cable)",
+  "type": "weight_reps",
+  "muscle": "lats",
+  "other": [
+   "triceps"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "pullover",
+  "rank": 3
+ },
+ {
+  "id": "55E6546F",
+  "title": "Bent Over Row (Barbell)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "row",
+  "rank": 1
+ },
+ {
+  "id": "23E92538",
+  "title": "Bent Over Row (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "row",
+  "rank": 1
+ },
+ {
+  "id": "0393F233",
+  "title": "Seated Cable Row - V Grip (Cable)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "row",
+  "rank": 1
+ },
+ {
+  "id": "425805F4",
+  "title": "Inverted Row",
+  "type": "reps_only",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "bar",
+   "cable"
+  ],
+  "pattern": "row",
+  "rank": 2
+ },
+ {
+  "id": "EA820646",
+  "title": "Bent Over Row (Band)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "row",
+  "rank": 2
+ },
+ {
+  "id": "05487216",
+  "title": "Gorilla Row (Kettlebell)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "kettlebell",
+  "needs": [
+   "kettlebell"
+  ],
+  "pattern": "row",
+  "rank": 2
+ },
+ {
+  "id": "1B89CA1B",
+  "title": "Renegade Row (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "row",
+  "rank": 3
+ },
+ {
+  "id": "7B8D84E8",
+  "title": "Overhead Press (Barbell)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "triceps",
+   "abdominals"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "overhead",
+  "rank": 1
+ },
+ {
+  "id": "878CD1D0",
+  "title": "Shoulder Press (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "overhead",
+  "rank": 1
+ },
+ {
+  "id": "A69FF221",
+  "title": "Arnold Press (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "overhead",
+  "rank": 2
+ },
+ {
+  "id": "6433CD93",
+  "title": "Kettlebell Shoulder Press",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "triceps"
+  ],
+  "equipment": "kettlebell",
+  "needs": [
+   "kettlebell"
+  ],
+  "pattern": "overhead",
+  "rank": 2
+ },
+ {
+  "id": "0EFE8162",
+  "title": "Pike Pushup",
+  "type": "reps_only",
+  "muscle": "shoulders",
+  "other": [
+   "triceps",
+   "chest"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "overhead",
+  "rank": 2
+ },
+ {
+  "id": "422B08F1",
+  "title": "Lateral Raise (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "lateral",
+  "rank": 3
+ },
+ {
+  "id": "BE289E45",
+  "title": "Lateral Raise (Cable)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "lateral",
+  "rank": 3
+ },
+ {
+  "id": "DF200976",
+  "title": "Lateral Raise (Band)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "lateral",
+  "rank": 3
+ },
+ {
+  "id": "E5988A0A",
+  "title": "Rear Delt Reverse Fly (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "upper_back"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "rear",
+  "rank": 3
+ },
+ {
+  "id": "BE640BA0",
+  "title": "Face Pull",
+  "type": "weight_reps",
+  "muscle": "shoulders",
+  "other": [
+   "biceps"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "rear",
+  "rank": 3
+ },
+ {
+  "id": "E8D86EE8",
+  "title": "Band Pullaparts",
+  "type": "reps_only",
+  "muscle": "shoulders",
+  "other": [
+   "upper_back"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "rear",
+  "rank": 3
+ },
+ {
+  "id": "A5AC6449",
+  "title": "Bicep Curl (Barbell)",
+  "type": "weight_reps",
+  "muscle": "biceps",
+  "other": [],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "curl",
+  "rank": 3
+ },
+ {
+  "id": "37FCC2BB",
+  "title": "Bicep Curl (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "biceps",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "curl",
+  "rank": 3
+ },
+ {
+  "id": "7E3BC8B6",
+  "title": "Hammer Curl (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "biceps",
+  "other": [
+   "forearms"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "hammer",
+  "rank": 4
+ },
+ {
+  "id": "1D4B3D6B",
+  "title": "Hammer Curl (Band)",
+  "type": "weight_reps",
+  "muscle": "biceps",
+  "other": [
+   "forearms"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "hammer",
+  "rank": 3
+ },
+ {
+  "id": "ADA8623C",
+  "title": "Bicep Curl (Cable)",
+  "type": "weight_reps",
+  "muscle": "biceps",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "curl",
+  "rank": 3
+ },
+ {
+  "id": "94B7239B",
+  "title": "Triceps Rope Pushdown",
+  "type": "weight_reps",
+  "muscle": "triceps",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "pushdown",
+  "rank": 3
+ },
+ {
+  "id": "68F8A292",
+  "title": "Skullcrusher (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "triceps",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "extension",
+  "rank": 3
+ },
+ {
+  "id": "3765684D",
+  "title": "Triceps Extension (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "triceps",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "extension",
+  "rank": 3
+ },
+ {
+  "id": "35B51B87",
+  "title": "Bench Press - Close Grip (Barbell)",
+  "type": "weight_reps",
+  "muscle": "triceps",
+  "other": [
+   "chest",
+   "shoulders"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell",
+   "bench"
+  ],
+  "pattern": "press",
+  "rank": 2
+ },
+ {
+  "id": "CD6DC8E5",
+  "title": "Bench Dip",
+  "type": "reps_only",
+  "muscle": "triceps",
+  "other": [
+   "shoulders",
+   "chest"
+  ],
+  "equipment": "other",
+  "needs": [
+   "bench"
+  ],
+  "pattern": "dip",
+  "rank": 3
+ },
+ {
+  "id": "6575F52D",
+  "title": "Diamond Push Up",
+  "type": "reps_only",
+  "muscle": "triceps",
+  "other": [
+   "chest",
+   "shoulders"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "press",
+  "rank": 3
+ },
+ {
+  "id": "A57D38D5",
+  "title": "Floor Triceps Dip",
+  "type": "reps_only",
+  "muscle": "triceps",
+  "other": [
+   "shoulders"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "dip",
+  "rank": 4
+ },
+ {
+  "id": "D04AC939",
+  "title": "Squat (Barbell)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "squat",
+  "rank": 1
+ },
+ {
+  "id": "3D0C7C75",
+  "title": "Goblet Squat",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "squat",
+  "rank": 1
+ },
+ {
+  "id": "A127DA73",
+  "title": "Kettlebell Goblet Squat",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "kettlebell",
+  "needs": [
+   "kettlebell"
+  ],
+  "pattern": "squat",
+  "rank": 1
+ },
+ {
+  "id": "C7973E0E",
+  "title": "Leg Press (Machine)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "legpress"
+  ],
+  "pattern": "squat",
+  "rank": 1
+ },
+ {
+  "id": "75A4F6C4",
+  "title": "Leg Extension (Machine)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "legcurl"
+  ],
+  "pattern": "extension",
+  "rank": 3
+ },
+ {
+  "id": "B5D3A742",
+  "title": "Bulgarian Split Squat (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells",
+   "bench"
+  ],
+  "pattern": "lunge",
+  "rank": 2
+ },
+ {
+  "id": "FFDA283B",
+  "title": "Reverse Lunge (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "lunge",
+  "rank": 2
+ },
+ {
+  "id": "C284D923",
+  "title": "Reverse Lunge",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "lunge",
+  "rank": 2
+ },
+ {
+  "id": "9694DA61",
+  "title": "Squat (Bodyweight)",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "squat",
+  "rank": 2
+ },
+ {
+  "id": "F1258206",
+  "title": "Squat (Band)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "squat",
+  "rank": 2
+ },
+ {
+  "id": "2B4B7310",
+  "title": "Romanian Deadlift (Barbell)",
+  "type": "weight_reps",
+  "muscle": "hamstrings",
+  "other": [
+   "glutes",
+   "lower_back",
+   "upper_back",
+   "lats"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "hinge",
+  "rank": 1
+ },
+ {
+  "id": "72CFFAD5",
+  "title": "Romanian Deadlift (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "hamstrings",
+  "other": [
+   "glutes",
+   "lower_back",
+   "upper_back",
+   "lats"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "hinge",
+  "rank": 1
+ },
+ {
+  "id": "B8127AD1",
+  "title": "Lying Leg Curl (Machine)",
+  "type": "weight_reps",
+  "muscle": "hamstrings",
+  "other": [
+   "calves"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "legcurl"
+  ],
+  "pattern": "legcurl",
+  "rank": 3
+ },
+ {
+  "id": "C6272009",
+  "title": "Deadlift (Barbell)",
+  "type": "weight_reps",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps",
+   "lower_back",
+   "upper_back",
+   "lats",
+   "traps"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell"
+  ],
+  "pattern": "hinge",
+  "rank": 1
+ },
+ {
+  "id": "99507114",
+  "title": "Deadlift (Band)",
+  "type": "weight_reps",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps",
+   "lower_back",
+   "upper_back",
+   "lats",
+   "traps"
+  ],
+  "equipment": "resistance_band",
+  "needs": [
+   "band"
+  ],
+  "pattern": "hinge",
+  "rank": 2
+ },
+ {
+  "id": "D57C2EC7",
+  "title": "Hip Thrust (Barbell)",
+  "type": "weight_reps",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps",
+   "adductors"
+  ],
+  "equipment": "barbell",
+  "needs": [
+   "barbell",
+   "bench"
+  ],
+  "pattern": "thrust",
+  "rank": 2
+ },
+ {
+  "id": "DA5430FC",
+  "title": "Hip Thrust (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps",
+   "adductors"
+  ],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells",
+   "bench"
+  ],
+  "pattern": "thrust",
+  "rank": 2
+ },
+ {
+  "id": "CBC0D834",
+  "title": "Single Leg Glute Bridge",
+  "type": "reps_only",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "thrust",
+  "rank": 2,
+  "mat": true
+ },
+ {
+  "id": "CDA23948",
+  "title": "Glute Bridge",
+  "type": "reps_only",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "thrust",
+  "rank": 2,
+  "mat": true
+ },
+ {
+  "id": "F8A0FCCA",
+  "title": "Kettlebell Swing",
+  "type": "weight_reps",
+  "muscle": "full_body",
+  "other": [],
+  "equipment": "kettlebell",
+  "needs": [
+   "kettlebell"
+  ],
+  "pattern": "swing",
+  "rank": 2
+ },
+ {
+  "id": "6DA40660",
+  "title": "Standing Calf Raise (Dumbbell)",
+  "type": "weight_reps",
+  "muscle": "calves",
+  "other": [],
+  "equipment": "dumbbell",
+  "needs": [
+   "dumbbells"
+  ],
+  "pattern": "calf",
+  "rank": 4
+ },
+ {
+  "id": "06745E58",
+  "title": "Standing Calf Raise",
+  "type": "reps_only",
+  "muscle": "calves",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "calf",
+  "rank": 4
+ },
+ {
+  "id": "91237BDD",
+  "title": "Calf Press (Machine)",
+  "type": "weight_reps",
+  "muscle": "calves",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "legpress"
+  ],
+  "pattern": "calf",
+  "rank": 4
+ },
+ {
+  "id": "F8356514",
+  "title": "Hanging Leg Raise",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [
+   "forearms"
+  ],
+  "equipment": "none",
+  "needs": [
+   "bar"
+  ],
+  "pattern": "legraise",
+  "rank": 2
+ },
+ {
+  "id": "23A48484",
+  "title": "Cable Crunch",
+  "type": "weight_reps",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cable"
+  ],
+  "pattern": "crunch",
+  "rank": 3
+ },
+ {
+  "id": "C6C9B8A0",
+  "title": "Plank",
+  "type": "duration",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "E3EDA509",
+  "title": "Side Plank",
+  "type": "duration",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "A41C7261",
+  "title": "Bicycle Crunch",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "crunch",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "09C9F635",
+  "title": "Lying Leg Raise",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "legraise",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "BB83BDDE",
+  "title": "Russian Twist (Bodyweight)",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "twist",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "D8911FC4",
+  "title": "Dead Bug",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "218DA87C",
+  "title": "Superman",
+  "type": "reps_only",
+  "muscle": "lower_back",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "back",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "3303376C",
+  "title": "Elliptical Trainer",
+  "type": "distance_duration",
+  "muscle": "cardio",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "cardio"
+  ],
+  "pattern": "cardio",
+  "rank": 1
+ },
+ {
+  "id": "F49E31D6",
+  "title": "Mountain Climber",
+  "type": "reps_only",
+  "muscle": "full_body",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "cardio",
+  "rank": 2
+ },
+ {
+  "id": "BB792A36",
+  "title": "Burpee",
+  "type": "reps_only",
+  "muscle": "full_body",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "cardio",
+  "rank": 2
+ },
+ {
+  "id": "991833C2",
+  "title": "Jumping Jack",
+  "type": "reps_only",
+  "muscle": "full_body",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "cardio",
+  "rank": 3
+ },
+ {
+  "id": "243710DE",
+  "title": "Treadmill",
+  "type": "distance_duration",
+  "muscle": "cardio",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "treadmill"
+  ],
+  "pattern": "cardio",
+  "rank": 1
+ },
+ {
+  "id": "D8F7F851",
+  "title": "Cycling",
+  "type": "distance_duration",
+  "muscle": "cardio",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "bike"
+  ],
+  "pattern": "cardio",
+  "rank": 1
+ },
+ {
+  "id": "0222DB42",
+  "title": "Rowing Machine",
+  "type": "distance_duration",
+  "muscle": "cardio",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "rower"
+  ],
+  "pattern": "cardio",
+  "rank": 1
+ },
+ {
+  "id": "040BA2E3",
+  "title": "Jump Rope",
+  "type": "duration",
+  "muscle": "cardio",
+  "other": [],
+  "equipment": "other",
+  "needs": [
+   "rope"
+  ],
+  "pattern": "cardio",
+  "rank": 2
+ },
+ {
+  "id": "DDCC3821",
+  "title": "Squat (Smith Machine)",
+  "type": "weight_reps",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "smith"
+  ],
+  "pattern": "squat",
+  "rank": 1
+ },
+ {
+  "id": "0FBF7195",
+  "title": "Bench Press (Smith Machine)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "smith",
+   "bench"
+  ],
+  "pattern": "press",
+  "rank": 1
+ },
+ {
+  "id": "3A6FA3D1",
+  "title": "Incline Bench Press (Smith Machine)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "smith",
+   "bench"
+  ],
+  "pattern": "incline",
+  "rank": 2
+ },
+ {
+  "id": "0B9B92BA",
+  "title": "Romanian Deadlift (Smith Machine)",
+  "type": "weight_reps",
+  "muscle": "hamstrings",
+  "other": [
+   "glutes",
+   "lower_back",
+   "upper_back",
+   "lats"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "smith"
+  ],
+  "pattern": "hinge",
+  "rank": 1
+ },
+ {
+  "id": "291ABA92",
+  "title": "Hip Thrust (Smith Machine)",
+  "type": "weight_reps",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "quadriceps",
+   "adductors"
+  ],
+  "equipment": "machine",
+  "needs": [
+   "smith",
+   "bench"
+  ],
+  "pattern": "thrust",
+  "rank": 2
+ },
+ {
+  "id": "AA52E8D2",
+  "title": "Standing Calf Raise (Smith)",
+  "type": "weight_reps",
+  "muscle": "calves",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "smith"
+  ],
+  "pattern": "calf",
+  "rank": 4
+ },
+ {
+  "id": "9DCE2D64",
+  "title": "Butterfly (Pec Deck)",
+  "type": "weight_reps",
+  "muscle": "chest",
+  "other": [],
+  "equipment": "machine",
+  "needs": [
+   "pecdeck"
+  ],
+  "pattern": "fly",
+  "rank": 3
+ },
+ {
+  "id": "8A2E6481",
+  "title": "Low Row (Suspension)",
+  "type": "reps_only",
+  "muscle": "upper_back",
+  "other": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": "suspension",
+  "needs": [
+   "trx"
+  ],
+  "pattern": "row",
+  "rank": 2
+ },
+ {
+  "id": "720B0D70",
+  "title": "Chest Fly (Suspension)",
+  "type": "reps_only",
+  "muscle": "chest",
+  "other": [],
+  "equipment": "suspension",
+  "needs": [
+   "trx"
+  ],
+  "pattern": "fly",
+  "rank": 3
+ },
+ {
+  "id": "0B4C1902",
+  "title": "Bicep Curl (Suspension)",
+  "type": "reps_only",
+  "muscle": "biceps",
+  "other": [],
+  "equipment": "suspension",
+  "needs": [
+   "trx"
+  ],
+  "pattern": "curl",
+  "rank": 3
+ },
+ {
+  "id": "B82D6418",
+  "title": "Squat (Suspension)",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "suspension",
+  "needs": [
+   "trx"
+  ],
+  "pattern": "squat",
+  "rank": 2
+ },
+ {
+  "id": "D410F649",
+  "title": "Jack Knife (Suspension)",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "suspension",
+  "needs": [
+   "trx"
+  ],
+  "pattern": "crunch",
+  "rank": 3
+ },
+ {
+  "id": "56092DD1",
+  "title": "Box Jump",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes",
+   "calves"
+  ],
+  "equipment": "other",
+  "needs": [
+   "box"
+  ],
+  "pattern": "jump",
+  "rank": 3
+ },
+ {
+  "id": "128A2381",
+  "title": "Step Up",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes"
+  ],
+  "equipment": "other",
+  "needs": [
+   "box"
+  ],
+  "pattern": "lunge",
+  "rank": 2
+ },
+ {
+  "id": "99D5F10E",
+  "title": "Ab Wheel",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "other",
+  "needs": [
+   "wheel"
+  ],
+  "pattern": "rollout",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "DCF3B31B",
+  "title": "Crunch",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "crunch",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "970ADF87",
+  "title": "Hollow Rock",
+  "type": "duration",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "BD0AD077",
+  "title": "Bird Dog",
+  "type": "reps_only",
+  "muscle": "glutes",
+  "other": [
+   "hamstrings",
+   "shoulders"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "7952B5CD",
+  "title": "Reverse Crunch",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "legraise",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "2FA77B28",
+  "title": "Flutter Kicks",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "legraise",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "75BAC5C3",
+  "title": "Toe Touch",
+  "type": "reps_only",
+  "muscle": "abdominals",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "crunch",
+  "rank": 4,
+  "mat": true
+ },
+ {
+  "id": "99B49684",
+  "title": "Reverse Plank",
+  "type": "duration",
+  "muscle": "abdominals",
+  "other": [
+   "triceps"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 3,
+  "mat": true
+ },
+ {
+  "id": "150E076B",
+  "title": "High Knees",
+  "type": "reps_only",
+  "muscle": "full_body",
+  "other": [],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "cardio",
+  "rank": 2
+ },
+ {
+  "id": "70D4EBBF",
+  "title": "Jump Squat",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes",
+   "calves"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "squat",
+  "rank": 3
+ },
+ {
+  "id": "F2A37357",
+  "title": "Lateral Lunge",
+  "type": "reps_only",
+  "muscle": "quadriceps",
+  "other": [
+   "hamstrings",
+   "glutes",
+   "abductors"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "lunge",
+  "rank": 3
+ },
+ {
+  "id": "502FCE31",
+  "title": "Shoulder Taps",
+  "type": "reps_only",
+  "muscle": "shoulders",
+  "other": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "none",
+  "needs": [],
+  "pattern": "hold",
+  "rank": 3
+ }
+]

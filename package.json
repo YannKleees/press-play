@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "css": "tailwindcss -i src/style.css -o public/style.css --minify",
+    "test": "node --test tests/lib.test.js tests/plan.test.js tests/make.test.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4",
+    "tailwindcss": "^4"
+  }
+}

@@ -1,0 +1,5 @@
+fastapi
+httpx
+cryptography
+python-dotenv
+uvicorn
