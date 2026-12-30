@@ -9,7 +9,7 @@ Tap what you want to train and what is free around you, then start. Every set la
   <img src="docs/3-workout.png" width="24%" alt="A finished workout with a video for every exercise">
 </p>
 
-**[Watch the 48 second video with sound](docs/promo.mp4)**
+**[Watch the 40 second video with sound](docs/promo.mp4)**
 
 Press Play is an independent companion. It is not operated or endorsed by Hevy.
 
@@ -85,4 +85,4 @@ python blender/room.py --export blender/room.blend   # needs pip install bpy
 
 ## Credits
 
-The body starts from the MakeHuman base mesh (CC0). The app uses three.js (MIT) and the Inter typeface (OFL). Exercise videos play in YouTube's own player and belong to their creators. The clip in the promo video is by PureGym on YouTube.
+The body starts from the MakeHuman base mesh (CC0). The app uses three.js (MIT) and the Inter typeface (OFL). Exercise videos play in YouTube's own player and belong to their creators.
